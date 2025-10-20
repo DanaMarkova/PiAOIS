@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель управления</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Панель управления</h1>
+            <div class="status">
+                <span class="status-indicator <%= status.isReady ? 'ready' : 'not-ready' %>">
+                    База данных: <%= status.isReady ? '✅ Подключена' : '❌ Отсутсвует связь' %>
+                </span>
+                
+            </div>
+        </header>
+        
+        <main>

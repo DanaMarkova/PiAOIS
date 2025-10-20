@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensor Data Recorder</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Sensor Data Recorder</h1>
+            <div class="status">
+                <span class="status-indicator <%= status.isReady ? 'ready' : 'not-ready' %>">
+                    Database: <%= status.isReady ? '✅ Ready' : '❌ Not Ready' %>
+                </span>
+                <span class="status-indicator <%= status.isRecording ? 'recording' : 'stopped' %>">
+                    Recording: <%= status.isRecording ? '🔴 Active' : '⚫ Stopped' %>
+                </span>
+            </div>
+        </header>
+        
+        <main>
+            <%- body %>
+        </main>
+    </div>
+    <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<%- include('header', {status: status}) %>
+
+<div class="controls">
+    <button id="startBtn" class="btn btn-start" <%= !status.isReady ? 'disabled' : '' %>>
+        ▶️ Начать запись
+    </button>
+    <button id="stopBtn" class="btn btn-stop" <%= !status.isRecording ? 'disabled' : '' %>>
+        ⏹️ Остановить запись
+    </button>
+    
+    <div class="time-controls">
+        <div class="time-label">Показать данные за:</div>
+        <div class="time-input-group">
+            <input type="number" id="timeInput" min="1" max="3600" value="5" class="time-input">
+            <span class="time-unit">секунд</span>
+        </div>
+        <button id="showDataBtn" class="btn btn-show">
+            📈 Показать
+        </button>
+    </div>
+    
+    <button id="clearBtn" class="btn btn-clear">
+        🗑️ Очистить таблицу
+    </button>
+</div>
+
+<div class="data-section">
+    <h2>Данные с датчиков</h2>
+    <div id="dataContainer">
+        <p class="no-data">Выберите интервал времени и нажмите "Показать" для отображения данных</p>
+    </div>
+</div>
+
+
+
+<%- include('footer') %>
